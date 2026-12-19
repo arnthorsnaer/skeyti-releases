@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>Skeyti</title><script>
+const m = location.pathname.match(/^\/skeyti-releases\/(staging|beta)(\/.*)$/);
+location.replace(m ? `/skeyti-releases/${m[1]}/?go=${encodeURIComponent(m[2] + location.search)}${location.hash}` : "/skeyti-releases/");
+</script>
