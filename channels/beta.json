@@ -1,0 +1,11 @@
+{
+  "version": "0.47.14+beta.9fdbd7d",
+  "notes": "Skeyti 0.47.14+beta.9fdbd7d",
+  "pub_date": "2026-12-20T08:31:47.991Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM3dzWEVrYjNoa24xR0pVY0crRE5VSGxvZko2UEcvZi9aaTFvdUFvdzhyaHVpRnBxS1hXbmwzbzlqNTM2Zk9yTG1sSGdITk5INzkyWmFnaXdiVTF5QXZxTEJCUm93eVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU1NTA3CWZpbGU6U2tleXRpLmFwcC50YXIuZ3oJdmVyc2lvbjowLjQ3LjE0K2JldGEuOWZkYmQ3ZAp3dkhMYVJBZkYzWUZVbG9rZUUrRjJTUmZmKzJoVVNsUXp4TGhmRjErRVlyeXVnZUtoSTdBWFhlYU82eWdUVjd4YzVEek4wN3lpeUhneVNGbG9BM1NCUT09Cg==",
+      "url": "https://github.com/arnthorsnaer/skeyti-releases/releases/download/v0.47.14-beta/Skeyti.app.tar.gz"
+    }
+  }
+}
