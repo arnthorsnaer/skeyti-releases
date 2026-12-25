@@ -1,11 +1,11 @@
 {
-  "version": "0.60.1+staging.0610da0",
-  "notes": "Skeyti 0.60.1+staging.0610da0",
-  "pub_date": "2026-12-25T14:38:12.948Z",
+  "version": "0.60.2+staging.1cab38e",
+  "notes": "Skeyti 0.60.2+staging.1cab38e",
+  "pub_date": "2026-12-25T15:35:56.190Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM3dzWEVrYjNoa2l1bHo4aGZra0UrMHF3RU5UdWtSdnpkaHVIRnRVb01mWHB5R0pnVmdEM1B1VFdSQStBNy83MkdxVk0xWmkvdWUrandxKzFLQ05ibmJpbEQ5cHJCc1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA5NDkyCWZpbGU6U2tleXRpLmFwcC50YXIuZ3oJdmVyc2lvbjowLjYwLjErc3RhZ2luZy4wNjEwZGEwCmlYNU4zbnFxRUYrVjE5RHkzSzQyVDMzTmJQM1F6OFlyUUh1aGdkc0hBbHNCS2puYjcvb1ZNZnJVOXpkbFFiNGVTRUtrT2dZV3M3bmZKSFNZc2J2dEJnPT0K",
-      "url": "https://github.com/arnthorsnaer/skeyti-releases/releases/download/v0.60.1-staging/Skeyti.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM3dzWEVrYjNoa2hHWDhzSnlPQzBXU3RTRTJPYjRSWDFZWnhYbWNnYUtHRlJ3eTV1QzltSDlOWE5CbnZxdkVGMlRWbTZPWEtJU0NWYk1Zd1dzcjVhVjB4YTQ2bUpuM3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjEyOTU2CWZpbGU6U2tleXRpLmFwcC50YXIuZ3oJdmVyc2lvbjowLjYwLjIrc3RhZ2luZy4xY2FiMzhlCkVBKzl2MlV6bFB5VHB2MVNIQkZTOXAyRVUzRWUxNVhrRFl1WGd3K2dxaU9ocHdsZ3A1eHVsY2xPSTBLQUptMHpBcmMzQ1RkZ05XVWZzRzdHYnBHN0FRPT0K",
+      "url": "https://github.com/arnthorsnaer/skeyti-releases/releases/download/v0.60.2-staging/Skeyti.app.tar.gz"
     }
   }
 }
