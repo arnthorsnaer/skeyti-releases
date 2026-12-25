@@ -1,11 +1,11 @@
 {
-  "version": "0.59.9+beta.742b09e",
-  "notes": "Skeyti 0.59.9+beta.742b09e",
-  "pub_date": "2026-12-23T21:01:46.744Z",
+  "version": "0.60.3+beta.7fe3915",
+  "notes": "Skeyti 0.60.3+beta.7fe3915",
+  "pub_date": "2026-12-25T17:40:15.863Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM3dzWEVrYjNoa2xSbDV2QkJmNFJia3BCMHRsSlpwcGlKSEJFUWFLbm1YZWk4a05TcFN6SnI4TWFUQ0p2MUN3a2NXTWo3OVVMWDZwNHVmTUZNUDRzd1MraE0xRmhKblFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU5NzA2CWZpbGU6U2tleXRpLmFwcC50YXIuZ3oJdmVyc2lvbjowLjU5LjkrYmV0YS43NDJiMDllCm5yYTRwY3hQVGRUdG9idmJuZWxKcnhtL1ZvNytNT1ZKWlhVeEVYdmRyUlltaExNNlREUlU3QjlkU0pzRzc2eXU2azlkR2Y5SGZkcjdkTEVqc2FpY0F3PT0K",
-      "url": "https://github.com/arnthorsnaer/skeyti-releases/releases/download/v0.59.9-beta/Skeyti.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM3dzWEVrYjNoa21FUzl3UzdZdThaVlFUK01kVUFtYXZxVSsvN1NxenNCeVBIWUNJbEtxRForbjRyWXNnZm1ZdnV0OFNTc01oa2tGbWtPWURFQ1BCdkVCSXZzV040RFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjIwNDE1CWZpbGU6U2tleXRpLmFwcC50YXIuZ3oJdmVyc2lvbjowLjYwLjMrYmV0YS43ZmUzOTE1Cjk2bzJpNUQ2L253K1VEOG91YnF6Rjk2OStIcStPTndjM0tFRWJxNDZORkx2UjFaODdQTithRy9pUFU5L0ZMZ1pLWE91STZnNERpdTh6RC9yWldYYUF3PT0K",
+      "url": "https://github.com/arnthorsnaer/skeyti-releases/releases/download/v0.60.3-beta/Skeyti.app.tar.gz"
     }
   }
 }
